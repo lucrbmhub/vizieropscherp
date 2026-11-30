@@ -20,7 +20,7 @@ export const Route = createFileRoute("/over-ons")({
       { title: "Over ons | Vizier op Scherp" },
       { name: "description", content: "Vizier op Scherp is een regionaal bureau voor loopbaancoaching in Amsterdam en Haarlem. Maak kennis met ons verhaal, onze aanpak en onze vijf coaches." },
       { property: "og:title", content: "Over Vizier op Scherp" },
-      { property: "og:description", content: "Kwaliteit door focus. Eenvoud door organisatie. Eén aanspreekpunt, heldere afspraken en een klein team van vijf coaches." },
+      { property: "og:description", content: "Loopbaancoaching in Amsterdam en Haarlem. Maak kennis met ons verhaal, onze werkwijze en onze coaches." },
       { property: "og:type", content: "website" },
       { property: "og:url", content: `${SITE_URL}/over-ons` },
       ...socialImageMeta,
