@@ -23,7 +23,6 @@ import { Route as PrivacyverklaringRouteImport } from './routes/privacyverklarin
 import { Route as SitemapDotxmlRouteImport } from './routes/sitemap[.]xml'
 import { Route as UwvTrajectRouteImport } from './routes/uwv-traject'
 import { Route as VoorWerkgeversRouteImport } from './routes/voor-werkgevers'
-import { Route as Char91DotmcpChar93ListToolsRouteImport } from './routes/[.mcp]/list-tools'
 import { Route as Char91DotwellKnownChar93OauthProtectedResourceRouteImport } from './routes/[.well-known]/oauth-protected-resource'
 import { Route as InzichtenIndexRouteImport } from './routes/inzichten.index'
 import { Route as InzichtenBelemmerendeOvertuigingenWerkRouteImport } from './routes/inzichten.belemmerende-overtuigingen-werk'
@@ -61,7 +60,6 @@ import { Route as InzichtenVierBasisbehoeftenInWerkRouteImport } from './routes/
 import { Route as InzichtenWaarderingDieAankomtRouteImport } from './routes/inzichten.waardering-die-aankomt'
 import { Route as InzichtenWetenMaarNietDoenRouteImport } from './routes/inzichten.weten-maar-niet-doen'
 import { Route as InzichtenZenuwstelselTotRustBrengenRouteImport } from './routes/inzichten.zenuwstelsel-tot-rust-brengen'
-import { Route as Char91DotmcpChar93InvokeToolToolRouteImport } from './routes/[.mcp]/invoke-tool/$tool'
 import { Route as ApiPublicSubmitFormRouteImport } from './routes/api/public/submit-form'
 
 const IndexRoute = IndexRouteImport.update({
@@ -134,12 +132,6 @@ const VoorWerkgeversRoute = VoorWerkgeversRouteImport.update({
   path: '/voor-werkgevers',
   getParentRoute: () => rootRouteImport,
 } as any)
-const Char91DotmcpChar93ListToolsRoute =
-  Char91DotmcpChar93ListToolsRouteImport.update({
-    id: '/.mcp/list-tools',
-    path: '/.mcp/list-tools',
-    getParentRoute: () => rootRouteImport,
-  } as any)
 const Char91DotwellKnownChar93OauthProtectedResourceRoute =
   Char91DotwellKnownChar93OauthProtectedResourceRouteImport.update({
     id: '/.well-known/oauth-protected-resource',
@@ -357,12 +349,6 @@ const InzichtenZenuwstelselTotRustBrengenRoute =
     path: '/zenuwstelsel-tot-rust-brengen',
     getParentRoute: () => InzichtenRoute,
   } as any)
-const Char91DotmcpChar93InvokeToolToolRoute =
-  Char91DotmcpChar93InvokeToolToolRouteImport.update({
-    id: '/.mcp/invoke-tool/$tool',
-    path: '/.mcp/invoke-tool/$tool',
-    getParentRoute: () => rootRouteImport,
-  } as any)
 const ApiPublicSubmitFormRoute = ApiPublicSubmitFormRouteImport.update({
   id: '/api/public/submit-form',
   path: '/api/public/submit-form',
@@ -384,7 +370,6 @@ export interface FileRoutesByFullPath {
   '/sitemap.xml': typeof SitemapDotxmlRoute
   '/uwv-traject': typeof UwvTrajectRoute
   '/voor-werkgevers': typeof VoorWerkgeversRoute
-  '/.mcp/list-tools': typeof Char91DotmcpChar93ListToolsRoute
   '/.well-known/oauth-protected-resource': typeof Char91DotwellKnownChar93OauthProtectedResourceRoute
   '/inzichten/belemmerende-overtuigingen-werk': typeof InzichtenBelemmerendeOvertuigingenWerkRoute
   '/inzichten/duurzaam-inzetbaar-blijven': typeof InzichtenDuurzaamInzetbaarBlijvenRoute
@@ -422,7 +407,6 @@ export interface FileRoutesByFullPath {
   '/inzichten/weten-maar-niet-doen': typeof InzichtenWetenMaarNietDoenRoute
   '/inzichten/zenuwstelsel-tot-rust-brengen': typeof InzichtenZenuwstelselTotRustBrengenRoute
   '/inzichten/': typeof InzichtenIndexRoute
-  '/.mcp/invoke-tool/$tool': typeof Char91DotmcpChar93InvokeToolToolRoute
   '/api/public/submit-form': typeof ApiPublicSubmitFormRoute
 }
 export interface FileRoutesByTo {
@@ -439,7 +423,6 @@ export interface FileRoutesByTo {
   '/sitemap.xml': typeof SitemapDotxmlRoute
   '/uwv-traject': typeof UwvTrajectRoute
   '/voor-werkgevers': typeof VoorWerkgeversRoute
-  '/.mcp/list-tools': typeof Char91DotmcpChar93ListToolsRoute
   '/.well-known/oauth-protected-resource': typeof Char91DotwellKnownChar93OauthProtectedResourceRoute
   '/inzichten/belemmerende-overtuigingen-werk': typeof InzichtenBelemmerendeOvertuigingenWerkRoute
   '/inzichten/duurzaam-inzetbaar-blijven': typeof InzichtenDuurzaamInzetbaarBlijvenRoute
@@ -477,7 +460,6 @@ export interface FileRoutesByTo {
   '/inzichten/weten-maar-niet-doen': typeof InzichtenWetenMaarNietDoenRoute
   '/inzichten/zenuwstelsel-tot-rust-brengen': typeof InzichtenZenuwstelselTotRustBrengenRoute
   '/inzichten': typeof InzichtenIndexRoute
-  '/.mcp/invoke-tool/$tool': typeof Char91DotmcpChar93InvokeToolToolRoute
   '/api/public/submit-form': typeof ApiPublicSubmitFormRoute
 }
 export interface FileRoutesById {
@@ -496,7 +478,6 @@ export interface FileRoutesById {
   '/sitemap.xml': typeof SitemapDotxmlRoute
   '/uwv-traject': typeof UwvTrajectRoute
   '/voor-werkgevers': typeof VoorWerkgeversRoute
-  '/.mcp/list-tools': typeof Char91DotmcpChar93ListToolsRoute
   '/.well-known/oauth-protected-resource': typeof Char91DotwellKnownChar93OauthProtectedResourceRoute
   '/inzichten/belemmerende-overtuigingen-werk': typeof InzichtenBelemmerendeOvertuigingenWerkRoute
   '/inzichten/duurzaam-inzetbaar-blijven': typeof InzichtenDuurzaamInzetbaarBlijvenRoute
@@ -534,7 +515,6 @@ export interface FileRoutesById {
   '/inzichten/weten-maar-niet-doen': typeof InzichtenWetenMaarNietDoenRoute
   '/inzichten/zenuwstelsel-tot-rust-brengen': typeof InzichtenZenuwstelselTotRustBrengenRoute
   '/inzichten/': typeof InzichtenIndexRoute
-  '/.mcp/invoke-tool/$tool': typeof Char91DotmcpChar93InvokeToolToolRoute
   '/api/public/submit-form': typeof ApiPublicSubmitFormRoute
 }
 export interface FileRouteTypes {
@@ -554,7 +534,6 @@ export interface FileRouteTypes {
     | '/sitemap.xml'
     | '/uwv-traject'
     | '/voor-werkgevers'
-    | '/.mcp/list-tools'
     | '/.well-known/oauth-protected-resource'
     | '/inzichten/belemmerende-overtuigingen-werk'
     | '/inzichten/duurzaam-inzetbaar-blijven'
@@ -592,7 +571,6 @@ export interface FileRouteTypes {
     | '/inzichten/weten-maar-niet-doen'
     | '/inzichten/zenuwstelsel-tot-rust-brengen'
     | '/inzichten/'
-    | '/.mcp/invoke-tool/$tool'
     | '/api/public/submit-form'
   fileRoutesByTo: FileRoutesByTo
   to:
@@ -609,7 +587,6 @@ export interface FileRouteTypes {
     | '/sitemap.xml'
     | '/uwv-traject'
     | '/voor-werkgevers'
-    | '/.mcp/list-tools'
     | '/.well-known/oauth-protected-resource'
     | '/inzichten/belemmerende-overtuigingen-werk'
     | '/inzichten/duurzaam-inzetbaar-blijven'
@@ -647,7 +624,6 @@ export interface FileRouteTypes {
     | '/inzichten/weten-maar-niet-doen'
     | '/inzichten/zenuwstelsel-tot-rust-brengen'
     | '/inzichten'
-    | '/.mcp/invoke-tool/$tool'
     | '/api/public/submit-form'
   id:
     | '__root__'
@@ -665,7 +641,6 @@ export interface FileRouteTypes {
     | '/sitemap.xml'
     | '/uwv-traject'
     | '/voor-werkgevers'
-    | '/.mcp/list-tools'
     | '/.well-known/oauth-protected-resource'
     | '/inzichten/belemmerende-overtuigingen-werk'
     | '/inzichten/duurzaam-inzetbaar-blijven'
@@ -703,7 +678,6 @@ export interface FileRouteTypes {
     | '/inzichten/weten-maar-niet-doen'
     | '/inzichten/zenuwstelsel-tot-rust-brengen'
     | '/inzichten/'
-    | '/.mcp/invoke-tool/$tool'
     | '/api/public/submit-form'
   fileRoutesById: FileRoutesById
 }
@@ -722,9 +696,7 @@ export interface RootRouteChildren {
   SitemapDotxmlRoute: typeof SitemapDotxmlRoute
   UwvTrajectRoute: typeof UwvTrajectRoute
   VoorWerkgeversRoute: typeof VoorWerkgeversRoute
-  Char91DotmcpChar93ListToolsRoute: typeof Char91DotmcpChar93ListToolsRoute
   Char91DotwellKnownChar93OauthProtectedResourceRoute: typeof Char91DotwellKnownChar93OauthProtectedResourceRoute
-  Char91DotmcpChar93InvokeToolToolRoute: typeof Char91DotmcpChar93InvokeToolToolRoute
   ApiPublicSubmitFormRoute: typeof ApiPublicSubmitFormRoute
 }
 
@@ -826,13 +798,6 @@ declare module '@tanstack/react-router' {
       path: '/voor-werkgevers'
       fullPath: '/voor-werkgevers'
       preLoaderRoute: typeof VoorWerkgeversRouteImport
-      parentRoute: typeof rootRouteImport
-    }
-    '/.mcp/list-tools': {
-      id: '/.mcp/list-tools'
-      path: '/.mcp/list-tools'
-      fullPath: '/.mcp/list-tools'
-      preLoaderRoute: typeof Char91DotmcpChar93ListToolsRouteImport
       parentRoute: typeof rootRouteImport
     }
     '/.well-known/oauth-protected-resource': {
@@ -1094,13 +1059,6 @@ declare module '@tanstack/react-router' {
       preLoaderRoute: typeof InzichtenZenuwstelselTotRustBrengenRouteImport
       parentRoute: typeof InzichtenRoute
     }
-    '/.mcp/invoke-tool/$tool': {
-      id: '/.mcp/invoke-tool/$tool'
-      path: '/.mcp/invoke-tool/$tool'
-      fullPath: '/.mcp/invoke-tool/$tool'
-      preLoaderRoute: typeof Char91DotmcpChar93InvokeToolToolRouteImport
-      parentRoute: typeof rootRouteImport
-    }
     '/api/public/submit-form': {
       id: '/api/public/submit-form'
       path: '/api/public/submit-form'
@@ -1228,10 +1186,8 @@ const rootRouteChildren: RootRouteChildren = {
   SitemapDotxmlRoute: SitemapDotxmlRoute,
   UwvTrajectRoute: UwvTrajectRoute,
   VoorWerkgeversRoute: VoorWerkgeversRoute,
-  Char91DotmcpChar93ListToolsRoute: Char91DotmcpChar93ListToolsRoute,
   Char91DotwellKnownChar93OauthProtectedResourceRoute:
     Char91DotwellKnownChar93OauthProtectedResourceRoute,
-  Char91DotmcpChar93InvokeToolToolRoute: Char91DotmcpChar93InvokeToolToolRoute,
   ApiPublicSubmitFormRoute: ApiPublicSubmitFormRoute,
 }
 export const routeTree = rootRouteImport
