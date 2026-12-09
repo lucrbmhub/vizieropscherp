@@ -35,7 +35,7 @@ export type CityLandingData = {
     sideText: string;
     sideList: string[];
   };
-  steps: {
+  steps?: {
     eyebrow: string;
     title: string;
     intro: string;
@@ -333,32 +333,34 @@ export default function CityLandingPage({ data }: { data: CityLandingData }) {
             </div>
           </section>
 
-          <section className="section section--paper">
-            <div className="container">
-              <div className="steps-grid">
-                <div>
-                  <span className="eyebrow">{data.steps.eyebrow}</span>
-                  <h2>{data.steps.title}</h2>
-                  <p>{data.steps.intro}</p>
-                  <p style={{ marginTop: 24 }}>
-                    <a className="btn btn--primary" href={planLink("stappen")}>{data.steps.cta.label}</a>
-                  </p>
-                </div>
-                <div>
-                  <div className="label">{data.steps.listLabel}</div>
-                  <div className="trap">
-                    {data.steps.items.map((s) => (
-                      <div className="trap__step" key={s.num}>
-                        <div className="trap__num">{s.num}</div>
-                        <h3>{s.title}</h3>
-                        <p>{s.text}</p>
-                      </div>
-                    ))}
+          {data.steps && (
+            <section className="section section--paper">
+              <div className="container">
+                <div className="steps-grid">
+                  <div>
+                    <span className="eyebrow">{data.steps.eyebrow}</span>
+                    <h2>{data.steps.title}</h2>
+                    <p>{data.steps.intro}</p>
+                    <p style={{ marginTop: 24 }}>
+                      <a className="btn btn--primary" href={planLink("stappen")}>{data.steps.cta.label}</a>
+                    </p>
+                  </div>
+                  <div>
+                    <div className="label">{data.steps.listLabel}</div>
+                    <div className="trap">
+                      {data.steps.items.map((s) => (
+                        <div className="trap__step" key={s.num}>
+                          <div className="trap__num">{s.num}</div>
+                          <h3>{s.title}</h3>
+                          <p>{s.text}</p>
+                        </div>
+                      ))}
+                    </div>
                   </div>
                 </div>
               </div>
-            </div>
-          </section>
+            </section>
+          )}
 
           <section className="section section--linnen">
             <div className="container">
