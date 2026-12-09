@@ -35,6 +35,7 @@ export const COACHES = [
   { name: "Lianne Both", bio: "Helpt je om van binnenuit te voelen wat je nodig hebt." },
   { name: "Floor van den Berg", bio: "Kijkt altijd breed: naar werk, leven en wat je energie geeft." },
   { name: "Maaike Pannekoek", bio: "Loopbaan- en coachprofessional in het netwerk van Vizier op Scherp." },
+  { name: "Larissa Laan", bio: "Helpt je inzicht te krijgen in je patronen, gevoelens en behoeften, met humor en een korreltje zout." },
 ];
 
 export const SERVICES = [

@@ -10,6 +10,7 @@ const COACHES_JSONLD = {
     { "@type": "Person", name: "Lianne Both", jobTitle: "Loopbaancoach", worksFor: { "@type": "Organization", name: "Vizier op Scherp" } },
     { "@type": "Person", name: "Maaike Pannekoek-Hänschen", jobTitle: "Loopbaancoach", worksFor: { "@type": "Organization", name: "Vizier op Scherp" } },
     { "@type": "Person", name: "Floor van den Berg", jobTitle: "Loopbaancoach", worksFor: { "@type": "Organization", name: "Vizier op Scherp" } },
+    { "@type": "Person", name: "Larissa Laan", jobTitle: "Loopbaancoach", worksFor: { "@type": "Organization", name: "Vizier op Scherp" } },
     { "@type": "Person", name: "Luc Buurman", jobTitle: "Loopbaancoach", worksFor: { "@type": "Organization", name: "Vizier op Scherp" } },
   ],
 };
@@ -18,7 +19,7 @@ export const Route = createFileRoute("/over-ons")({
   head: () => ({
     meta: [
       { title: "Over ons | Vizier op Scherp" },
-      { name: "description", content: "Vizier op Scherp is een regionaal bureau voor loopbaancoaching in Amsterdam en Haarlem. Maak kennis met ons verhaal, onze aanpak en onze vijf coaches." },
+      { name: "description", content: "Vizier op Scherp is een regionaal bureau voor loopbaancoaching in Amsterdam en Haarlem. Maak kennis met ons verhaal, onze aanpak en onze coaches." },
       { property: "og:title", content: "Over Vizier op Scherp" },
       { property: "og:description", content: "Loopbaancoaching in Amsterdam en Haarlem. Maak kennis met ons verhaal, onze werkwijze en onze coaches." },
       { property: "og:type", content: "website" },
@@ -104,7 +105,7 @@ const HTML = `<main id="main">
     <div class="grid g2" style="gap:32px;">
 
       <article class="card card--line coach" style="background:var(--linnen);">
-        <span class="avatar"><img src="/assets/zelah.jpg" alt="Zelah Dorrestijn" loading="lazy" /></span>
+        <span class="avatar"><img src="/assets/zelah-dorrestijn-loopbaancoach.webp" alt="Zelah Dorrestijn" loading="lazy" /></span>
         <div style="flex:1;">
           <h3>Zelah Dorrestijn</h3>
           <span class="role">Loopbaancoach, therapeut &amp; trainer</span>
@@ -121,7 +122,7 @@ const HTML = `<main id="main">
       </article>
 
       <article class="card card--line coach" style="background:var(--linnen);">
-        <span class="avatar"><img src="/assets/lianne.jpg" alt="Lianne Both" loading="lazy" /></span>
+        <span class="avatar"><img src="/assets/lianne-both-loopbaancoach.webp" alt="Lianne Both" loading="lazy" /></span>
         <div style="flex:1;">
           <h3>Lianne Both</h3>
           <span class="role">Loopbaancoach, trainer &amp; psycholoog</span>
@@ -139,7 +140,7 @@ const HTML = `<main id="main">
       </article>
 
       <article class="card card--line coach" style="background:var(--linnen);">
-        <span class="avatar"><img src="/assets/maaike.jpg" alt="Maaike Pannekoek" loading="lazy" /></span>
+        <span class="avatar"><img src="/assets/maaike-pannekoek-loopbaancoach.webp" alt="Maaike Pannekoek" loading="lazy" /></span>
         <div style="flex:1;">
           <h3>Maaike Pannekoek-Hänschen</h3>
           <span class="role">Loopbaancoach &amp; organisatieadviseur</span>
@@ -155,7 +156,7 @@ const HTML = `<main id="main">
       </article>
 
       <article class="card card--line coach" style="background:var(--linnen);">
-        <span class="avatar"><img src="/assets/floor.jpg" alt="Floor van den Berg" loading="lazy" /></span>
+        <span class="avatar"><img src="/assets/floor-van-den-berg-loopbaancoach.webp" alt="Floor van den Berg" loading="lazy" /></span>
         <div style="flex:1;">
           <h3>Floor van den Berg</h3>
           <span class="role">Loopbaancoach &amp; trainer</span>
@@ -172,7 +173,24 @@ const HTML = `<main id="main">
       </article>
 
       <article class="card card--line coach" style="background:var(--linnen);">
-        <span class="avatar"><img src="/assets/luc.jpg" alt="Luc Buurman" loading="lazy" /></span>
+        <span class="avatar"><img src="/assets/larissa-laan-loopbaancoach.webp" alt="Larissa Laan" loading="lazy" /></span>
+        <div style="flex:1;">
+          <h3>Larissa Laan</h3>
+          <span class="role">Loopbaancoach, trainer &amp; vitaliteitscoach</span>
+          <p class="coach-quote">&ldquo;Neem jezelf serieus, maar neem het leven ook met een korreltje zout.&rdquo;</p>
+          <p class="bio">Larissa heeft een achtergrond in HR, coaching en persoonlijke ontwikkeling. Ze helpt je inzicht te krijgen in je patronen, gevoelens en behoeften. Samen onderzoek je wat je drijft, waar je energie van krijgt, hoe je je grenzen aangeeft en hoe je keuzes maakt die echt bij je passen. Met een open, positieve en nuchtere aanpak combineert Larissa verdieping met humor en een korreltje zout.</p>
+          <div class="tags">
+            <span class="tag tag--hl">Noloc</span>
+            <span class="tag">Persoonlijk leiderschap</span>
+            <span class="tag">Vitaliteit</span>
+            <span class="tag">Teamcoaching</span>
+            <span class="tag">DISC</span>
+          </div>
+        </div>
+      </article>
+
+      <article class="card card--line coach" style="background:var(--linnen);">
+        <span class="avatar"><img src="/assets/luc-buurman-loopbaancoach.webp" alt="Luc Buurman" loading="lazy" /></span>
         <div style="flex:1;">
           <h3>Luc Buurman</h3>
           <span class="role">Loopbaancoach, trainer &amp; eigenaar</span>
@@ -241,7 +259,7 @@ const HTML = `<main id="main">
         <h2 class="h-section">Bewust klein, zorgvuldig samengesteld</h2>
       </div>
       <div style="display:flex;flex-direction:column;gap:20px;max-width:68ch;">
-        <p>Vizier op Scherp werkt met een netwerk van zelfstandige coaches: nu vijf, en bewust nooit meer dan tien. Dat is geen beperking maar een keuze: zo kennen we elke coach persoonlijk, blijft de kwaliteit hoog en weet u als opdrachtgever precies wie er bij uw medewerkers aan tafel zit.</p>
+        <p>Vizier op Scherp werkt met een netwerk van zelfstandige coaches: nu zes, en bewust nooit meer dan tien. Dat is geen beperking maar een keuze: zo kennen we elke coach persoonlijk, blijft de kwaliteit hoog en weet u als opdrachtgever precies wie er bij uw medewerkers aan tafel zit.</p>
         <p>Onze coaches zijn gecertificeerd en aangesloten bij een erkende beroepsvereniging of kwaliteitsregister, zoals Noloc, NOBCO of een vergelijkbaar register. Ze hebben achtergronden in coaching, psychologie, HR, recruitment en maatschappelijk werk. Samen begeleidden zij meer dan duizend trajecten rond loopbaan, coaching, werkfitheid en professionele groei, in onder meer onderwijs, zorg, overheid en zakelijke dienstverlening. Binnen het netwerk borgen we kwaliteit met intervisie en evalueren we elk traject.</p>
         <div class="ph" style="height:340px;border-radius:0 0 14px 14px;background-image:url(/assets/team-vizier-op-scherp.png);background-size:cover;background-position:center;">
           <span class="ph-anchor"></span>

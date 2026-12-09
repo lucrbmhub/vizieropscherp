@@ -237,12 +237,13 @@ const HTML = `<main id="main" class="vos-home">
       <p class="eyebrow">Het team</p>
       <h2 class="h-section">Ons coachnetwerk</h2>
     </div>
-    <div class="grid g4">
-      <div class="card coach-mini card--line"><span class="avatar"><img src="/assets/zelah.jpg" alt="Loopbaancoach Zelah Dorrestijn" loading="lazy" /></span><h3>Zelah</h3><span>Coaching · therapeut, ACT, zelfinzicht</span></div>
-      <div class="card coach-mini card--line"><span class="avatar"><img src="/assets/maaike.jpg" alt="Loopbaancoach Maaike Pannekoek-Hänschen" loading="lazy" /></span><h3>Maaike</h3><span>Coaching · onderwijs, zorg, leidinggevenden</span></div>
-      <div class="card coach-mini card--line"><span class="avatar"><img src="/assets/lianne.jpg" alt="Loopbaancoach Lianne Both" loading="lazy" /></span><h3>Lianne</h3><span>Coaching · persoonlijk leiderschap, loopbaan</span></div>
-      <div class="card coach-mini card--line"><span class="avatar"><img src="/assets/floor.jpg" alt="Loopbaancoach Floor van den Berg" loading="lazy" /></span><h3>Floor</h3><span>Loopbaancoaching · Positieve Gezondheid</span></div>
-      <div class="card coach-mini card--line"><span class="avatar"><img src="/assets/luc.jpg" alt="Loopbaancoach Luc Buurman" loading="lazy" /></span><h3>Luc</h3><span>Loopbaancoaching · richting, young professionals</span></div>
+    <div class="grid g3">
+      <div class="card coach-mini card--line"><span class="avatar"><img src="/assets/zelah-dorrestijn-loopbaancoach.webp" alt="Loopbaancoach Zelah Dorrestijn" loading="lazy" /></span><h3>Zelah</h3><span>Coaching · therapeut, ACT, zelfinzicht</span></div>
+      <div class="card coach-mini card--line"><span class="avatar"><img src="/assets/maaike-pannekoek-loopbaancoach.webp" alt="Loopbaancoach Maaike Pannekoek-Hänschen" loading="lazy" /></span><h3>Maaike</h3><span>Coaching · onderwijs, zorg, leidinggevenden</span></div>
+      <div class="card coach-mini card--line"><span class="avatar"><img src="/assets/lianne-both-loopbaancoach.webp" alt="Loopbaancoach Lianne Both" loading="lazy" /></span><h3>Lianne</h3><span>Coaching · persoonlijk leiderschap, loopbaan</span></div>
+      <div class="card coach-mini card--line"><span class="avatar"><img src="/assets/floor-van-den-berg-loopbaancoach.webp" alt="Loopbaancoach Floor van den Berg" loading="lazy" /></span><h3>Floor</h3><span>Loopbaancoaching · Positieve Gezondheid</span></div>
+      <div class="card coach-mini card--line"><span class="avatar"><img src="/assets/larissa-laan-loopbaancoach.webp" alt="Loopbaancoach Larissa Laan" loading="lazy" /></span><h3>Larissa</h3><span>Coaching · vitaliteit, persoonlijk leiderschap</span></div>
+      <div class="card coach-mini card--line"><span class="avatar"><img src="/assets/luc-buurman-loopbaancoach.webp" alt="Loopbaancoach Luc Buurman" loading="lazy" /></span><h3>Luc</h3><span>Loopbaancoaching · richting, young professionals</span></div>
     </div>
     <div style="margin-top:36px;display:flex;flex-wrap:wrap;gap:24px;align-items:center;">
       <a class="btn btn-outline" href="/over-ons#coaches">Bekijk alle coachprofielen</a>
