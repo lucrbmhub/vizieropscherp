@@ -99,7 +99,7 @@ const data: CityLandingData = {
     stats: [
       { num: "1.000+", label: "trajecten begeleid door ons coachnetwerk, in uiteenlopende sectoren" },
       { num: "Sinds 2016", label: "begeleiden we mensen bij hun loopbaanvragen" },
-      { num: "Gratis", label: "kennismaking, telefonisch of op locatie, voordat er iets vastligt" },
+      { num: "Betrouwbare Talentanalyse\u00a0", label: "Onze talentanalyses zijn wetenschappelijk onderbouwd en getoetst door COTAN." },
     ],
     quote:
       "“Het traject opende mijn ogen en gaf mij richting. Ik kan goed zorgen voor anderen. Nu stel ik mezelf elke dag de vraag: en wat wil ik.”",
