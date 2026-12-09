@@ -61,6 +61,31 @@ const data: CityLandingData = {
       "Begeleiding in jouw tempo, op locatie of online",
     ],
   },
+  steps: {
+    listLabel: "In vier stappen",
+    items: [
+      {
+        num: "Stap 1 · Overzicht",
+        title: "Helder krijgen waar je staat",
+        text: "Je vertelt wat er speelt, in je werk en daarbuiten. Samen ordenen jullie je vraag, zodat duidelijk wordt waar het om gaat.",
+      },
+      {
+        num: "Stap 2 · Inzicht",
+        title: "Zicht op wat je kunt en wilt",
+        text: "Je onderzoekt je talenten, je waarden en waar je energie van krijgt. Ook kijk je naar wat je tegenhoudt, zoals overtuigingen of gewoontes die je in de weg zitten.",
+      },
+      {
+        num: "Stap 3 · Richting",
+        title: "Een keuze die bij je past",
+        text: "Met dat inzicht bepaal je je richting: blijven en je werk anders inrichten, of een stap buiten je huidige baan. Je neemt de tijd voor die keuze, zodat hij van jou is.",
+      },
+      {
+        num: "Stap 4 · Actie",
+        title: "In beweging komen",
+        text: "Je zet concrete stappen: een gesprek met je leidinggevende, ander gedrag uitproberen, netwerken of solliciteren. Je rondt af als je zelf verder kunt.",
+      },
+    ],
+  },
   why: {
     eyebrow: "Waarom Vizier op Scherp",
     title: "Een klein netwerk waar je op kunt bouwen",

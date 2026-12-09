@@ -35,11 +35,11 @@ export type CityLandingData = {
     sideText: string;
     sideList: string[];
   };
-  steps?: {
-    eyebrow: string;
-    title: string;
-    intro: string;
-    cta: { label: string };
+  steps: {
+    eyebrow?: string;
+    title?: string;
+    intro?: string;
+    cta?: { label: string };
     listLabel: string;
     items: Array<{ num: string; title: string; text: string }>;
   };
@@ -333,17 +333,19 @@ export default function CityLandingPage({ data }: { data: CityLandingData }) {
             </div>
           </section>
 
-          {data.steps && (
-            <section className="section section--paper">
-              <div className="container">
+          <section className="section section--paper">
+            <div className="container">
+              {data.steps.title || data.steps.intro || data.steps.cta ? (
                 <div className="steps-grid">
                   <div>
-                    <span className="eyebrow">{data.steps.eyebrow}</span>
-                    <h2>{data.steps.title}</h2>
-                    <p>{data.steps.intro}</p>
-                    <p style={{ marginTop: 24 }}>
-                      <a className="btn btn--primary" href={planLink("stappen")}>{data.steps.cta.label}</a>
-                    </p>
+                    {data.steps.eyebrow && <span className="eyebrow">{data.steps.eyebrow}</span>}
+                    {data.steps.title && <h2>{data.steps.title}</h2>}
+                    {data.steps.intro && <p>{data.steps.intro}</p>}
+                    {data.steps.cta && (
+                      <p style={{ marginTop: 24 }}>
+                        <a className="btn btn--primary" href={planLink("stappen")}>{data.steps.cta.label}</a>
+                      </p>
+                    )}
                   </div>
                   <div>
                     <div className="label">{data.steps.listLabel}</div>
@@ -358,9 +360,22 @@ export default function CityLandingPage({ data }: { data: CityLandingData }) {
                     </div>
                   </div>
                 </div>
-              </div>
-            </section>
-          )}
+              ) : (
+                <div style={{ maxWidth: "64ch" }}>
+                  <div className="label">{data.steps.listLabel}</div>
+                  <div className="trap">
+                    {data.steps.items.map((s) => (
+                      <div className="trap__step" key={s.num}>
+                        <div className="trap__num">{s.num}</div>
+                        <h3>{s.title}</h3>
+                        <p>{s.text}</p>
+                      </div>
+                    ))}
+                  </div>
+                </div>
+              )}
+            </div>
+          </section>
 
           <section className="section section--linnen">
             <div className="container">
