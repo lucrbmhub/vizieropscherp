@@ -30,12 +30,12 @@ const data: CityLandingData = {
   recognise: {
     eyebrow: "Herken je dit?",
     title: "Tijd om stil te staan bij je werk",
-    intro: "In Amsterdam gaat alles snel. Juist dan schiet de vraag wat jij eigenlijk wilt er makkelijk bij in.",
+    intro: "In Amsterdam is er veel drukte en afleiding. Juist dan schiet de vraag wat jij eigenlijk wilt er makkelijk bij in.",
     cards: [
       { label: "Talent", title: "Waar ben ik eigenlijk goed in?", body: "Je krijgt complimenten over je werk, maar kunt zelf niet goed zeggen wat je sterk maakt." },
-      { label: "Switch", title: "Iets heel anders gaan doen", body: "Het idee komt steeds terug, maar je weet niet hoe je eraan begint." },
+      { label: "CARRIÈRESWITCH", title: "Iets heel anders gaan doen", body: "Het idee komt steeds terug, maar je weet niet hoe je eraan begint." },
       { label: "Betekenis", title: "Goed betaald, maar waar doe je het voor?", body: "Je carrière loopt, maar je mist het gevoel dat je werk ertoe doet." },
-      { label: "Werk en privé", title: "De laptop gaat elke avond weer open", body: "Je werk is nooit echt af, en dat merk je thuis." },
+      { label: "ONTWIKKELING", title: "Het gevoel hebben dat je stilstaat", body: "Je wilt je blijven ontwikkelen, maar je loop hier in vast." },
       { label: "Leidinggevende", title: "Het schuurt met je leidinggevende", body: "Je wilt het goed doen, maar jullie gesprekken lopen steeds vast." },
       { label: "Ondernemen", title: "Zelf iets beginnen?", body: "Het idee om voor jezelf te beginnen blijft terugkomen, maar je wilt de zekerheid niet zomaar opgeven." },
     ],
@@ -45,14 +45,13 @@ const data: CityLandingData = {
     eyebrow: "In Amsterdam",
     title: "Coaching in Amsterdam-Zuid",
     lead:
-      "Onze Amsterdamse locatie ligt aan het IJsbaanpad, in Amsterdam-Zuid bij het Olympisch Stadion. Goed bereikbaar met auto en openbaar vervoer; metrostation Amstelveenseweg ligt op loopafstand. Je gesprekken zijn hier of, als je dat prettiger vindt, online.",
+      "Onze Amsterdamse locatie ligt aan het IJsbaanpad, in Amsterdam-Zuid bij het Olympisch Stadion. Goed bereikbaar met auto en openbaar vervoer; metrostation Amstelveenseweg ligt op loopafstand. Je gesprekken zijn hier of online.",
     cardTitle: "Waar en hoe we werken",
-    cardText:
-      "Je gesprekken vinden plaats op onze locatie in Amsterdam-Zuid of online, wat het beste past bij jouw situatie en agenda. Mensen uit heel Groot-Amsterdam en daarbuiten komen daarvoor naar Amsterdam-Zuid.",
+    cardText: "\n",
     rows: [
       { title: "Locatie Amsterdam", text: "IJsbaanpad 9, 1076 CV Amsterdam-Zuid" },
       { title: "Ook in Haarlem", text: "Klein Heiligland 84, 2011 EJ Haarlem" },
-      { title: "Bereikbaar", text: "Op loopafstand van metrostation Amstelveenseweg" },
+      { title: "Bereikbaar", text: "Twee minuten rijden van de A10 afrit S108 en op loopafstand van metrostation Amstelveenseweg" },
     ],
     sideLabel: "Ruimte voor je verhaal",
     sideText:
