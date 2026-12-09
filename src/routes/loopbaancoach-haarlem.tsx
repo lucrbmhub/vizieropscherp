@@ -20,7 +20,7 @@ const data: CityLandingData = {
       </>
     ),
     lead:
-      "Twijfel je over je werk, zit je vast, of biedt je werkgever een loopbaantraject aan? In het centrum van Haarlem of online praat je met een ervaren, gecertificeerde loopbaancoach. Samen zoek je uit of je wilt groeien in je huidige rol of dat je iets anders wilt.",
+      "Twijfel je over je werk, wil je je blijven ontwikkelen of heb je het idee dat er meer in zit? In het centrum van Haarlem of online praat je met een ervaren, gecertificeerde loopbaancoach. Samen zoek je uit hoe je kan groeien in je huidige rol of dat je iets anders wilt.",
     primaryCta: { label: "Plan een kennismakingsgesprek" },
     secondaryCta: { label: "Bel 020 214 64 66", href: "tel:+31202146466" },
     note: "Gratis kennismaking · Een coachtraject vaak vergoed door je werkgever",
@@ -33,9 +33,9 @@ const data: CityLandingData = {
     intro: "Een gevoel dat blijft hangen of een vraag die steeds terugkomt. Met een coach in Haarlem maak je er een heldere keuze van.",
     cards: [
       { label: "Richting", title: "Welk werk past eigenlijk bij mij?", body: "Je weet wat je niet meer wilt. Wat je wél wilt, is nog vaag." },
-      { label: "Keuze", title: "Moet ik hier nog blijven?", body: "Je zit er al jaren goed, maar je vraagt je steeds vaker af of dit het nog is." },
-      { label: "Balans", title: "Elke dag de trein naar Amsterdam", body: "Het werk is goed, maar de reistijd gaat ten koste van alles eromheen." },
-      { label: "Overstap", title: "Na je veertigste nog iets anders?", body: "Je hebt ervaring genoeg, maar je vraagt je af of een nieuwe stap nog realistisch is." },
+      { label: "TALENTONTWIKKELING", title: "Wat zijn je talenten?", body: "En hoe kan je je loopbaan zo vormgeven dat je talenten het beste tot hun recht komen?" },
+      { label: "Balans", title: "Je werk - privé balans klopt niet meer", body: "Het is tijd om iets de veranderen, maar waar begin je?" },
+      { label: "GRENZEN STELLEN", title: "Je staat altijd klaar", body: "Je bent behulpzaam, verantwoordelijk en staat altijd klaar voor de ander, maar waar ligt je grens en hoe geeft je die aan?" },
       { label: "Solliciteren", title: "Solliciteren levert niets op", body: "Je stuurt brief na brief, maar een uitnodiging voor een gesprek blijft uit." },
       { label: "Energie", title: "Je werk kost meer dan het oplevert", body: "Je doet wat er moet gebeuren, maar aan het eind van de week is er weinig van je over." },
     ],
@@ -44,11 +44,10 @@ const data: CityLandingData = {
   location: {
     eyebrow: "In Haarlem",
     title: "Coaching in het centrum van Haarlem",
-    lead:
-      "Onze Haarlemse locatie ligt aan het Klein Heiligland, in het centrum en op loopafstand van station Haarlem. Een rustige plek voor een goed gesprek, dicht bij huis of werk. Je gesprekken zijn hier of, als je dat prettiger vindt, online.",
+    lead: "\n",
     cardTitle: "Waar en hoe we werken",
     cardText:
-      "Je gesprekken vinden plaats op onze locatie in Haarlem of online, wat het beste past bij jouw situatie en agenda. Mensen uit heel Kennemerland en daarbuiten zijn welkom op onze locatie in Haarlem.",
+      "Je gesprekken vinden plaats op onze locatie in Haarlem of online, wat het beste past bij jouw situatie en agenda.\u00a0",
     rows: [
       { title: "Locatie Haarlem", text: "Klein Heiligland 84, 2011 EJ Haarlem" },
       { title: "Ook in Amsterdam", text: "IJsbaanpad 9, 1076 CV Amsterdam-Zuid" },
