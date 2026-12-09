@@ -1,6 +1,7 @@
 import { createFileRoute } from "@tanstack/react-router";
 import { createHash } from "crypto";
 import { z } from "zod";
+import { getRateLimitKey } from "@/lib/rate-limit-key";
 
 const WORKBOOK_SLUGS = [
   "richting-scherp",
@@ -44,16 +45,6 @@ function hashIp(ip: string): string {
   return createHash("sha256").update(`${salt}:${ip}`).digest("hex");
 }
 
-function getClientIp(request: Request): string {
-  const xff = request.headers.get("x-forwarded-for");
-  if (xff) return xff.split(",")[0]!.trim();
-  return (
-    request.headers.get("cf-connecting-ip") ??
-    request.headers.get("x-real-ip") ??
-    "unknown"
-  );
-}
-
 function log(payload: Record<string, unknown>) {
   console.log(
     JSON.stringify({ ts: new Date().toISOString(), source: "submit-form", ...payload }),
@@ -73,8 +64,7 @@ export const Route = createFileRoute("/api/public/submit-form")({
           },
         }),
       POST: async ({ request }) => {
-        const ip = getClientIp(request);
-        const ipHash = hashIp(ip);
+        const ipHash = hashIp(getRateLimitKey(request.headers));
 
         let raw: unknown;
         try {

@@ -15,3 +15,4 @@
 - City landing pages supply their location-specific coach cards through route data and reuse existing profile assets and classes, so other pages remain unchanged.
 - Cookie consent uses the shared consent module with a versioned site-choice adapter and a pre-GTM bootstrap; the adapter mirrors purpose answers so the banner, other tabs and Google apply the same choice.
 - Interactive controls inside imported page HTML mount through a scoped React portal after hydration, preserving the original document structure and shared design-system controls.
+- Redirect targets and rate-limit buckets never depend on a single request header the sender controls (host, first x-forwarded-for value); redirects stay relative or use the canonical host, so visitors cannot be sent off-site or blocked by someone else.

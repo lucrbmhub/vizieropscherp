@@ -38,6 +38,8 @@ export function getRedirect(href: string, host: string): string | null {
   }
 
   if (!isWww && target === path) return null;
-  const origin = isWww ? `https://${CANONICAL_HOST}` : `${url.protocol}//${host}`;
-  return `${origin}${target}${url.search}`;
+  // Nooit de host uit het verzoek in het doeladres zetten: die kan de afzender zelf invullen.
+  // Buiten www blijft de doorverwijzing daarom relatief (zelfde site), met precies één schuine streep vooraan.
+  const origin = isWww ? `https://${CANONICAL_HOST}` : "";
+  return `${origin}${target.replace(/^\/+/, "/")}${url.search}`;
 }
