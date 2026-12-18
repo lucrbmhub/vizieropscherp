@@ -106,8 +106,10 @@ export const Route = createFileRoute("/api/public/submit-form")({
           return Response.json({ ok: false, reason: "server_error" }, { status: 500 });
         }
         if ((count ?? 0) >= RATE_LIMIT_MAX) {
+          // Same response as an accepted submission, so the caller cannot tell
+          // whether this bucket is exhausted. The submission is dropped.
           log({ event: "reject", reason: "rate_limited", form: data.form, ipHash, count });
-          return Response.json({ ok: false, reason: "rate_limited" }, { status: 429 });
+          return Response.json({ ok: true });
         }
 
         // Log attempt
