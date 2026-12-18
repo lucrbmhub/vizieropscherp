@@ -90,7 +90,7 @@ const HTML = `<main id="main" class="vos-home">
       <div class="hero-copy">
         <span class="badge">Loopbaancoach · Amsterdam, Haarlem en omgeving</span>
         <h1 class="h-hero"><span style="white-space:nowrap;">Persoonl<span class="idot">i</span>jke</span><br>loopbaan&shy;coaching. <span class="gold">Goed geregeld.</span></h1>
-        <p class="lead">Voor mensen die richting zoeken in hun werk, en voor werkgevers die loopbaano goed willen regelen.</p>
+        <p class="lead">Voor mensen die richting zoeken in hun werk, en voor werkgevers die loopbaanontwikkeling goed willen regelen.</p>
         <div class="btn-row">
           <a class="btn" style="background:var(--goud);color:var(--on-goud)" href="/coaching-voor-mij">Ik zoek coaching voor mezelf</a>
           <a class="btn btn-outline-light" href="/voor-werkgevers">Ik zoek coaching voor medewerkers</a>
