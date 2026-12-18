@@ -212,6 +212,17 @@ function Page() {
           <a className="btn btn-outline" href="/kennismaken">Neem contact op</a>
         </div>
       </div>
+
+      <div className="legal-form-actions">
+        <a
+          className="btn btn-outline"
+          href="/downloads/vizier-op-scherp-algemene-voorwaarden.pdf"
+          download="Vizier-op-Scherp-Algemene-voorwaarden.pdf"
+          type="application/pdf"
+        >
+          Download als pdf
+        </a>
+      </div>
     </LegalLayout>
   );
 }
