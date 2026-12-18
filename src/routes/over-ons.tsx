@@ -186,6 +186,7 @@ const HTML = `<main id="main">
             <span class="tag">Teamcoaching</span>
             <span class="tag">DISC</span>
           </div>
+          <a class="li-link" href="https://www.linkedin.com/in/larissa-laan/" rel="noopener noreferrer" target="_blank">LinkedIn &rarr;</a>
         </div>
       </article>
 
